@@ -1,38 +1,38 @@
 
 
-\<!-- ====================================================== -->
+<!-- ====================================================== -->
 
-\<!-- ARPITA SINGH | GITHUB PROFILE README                   -->
+<!-- ARPITA SINGH | GITHUB PROFILE README                   -->
 
-\<!-- ====================================================== -->
+<!-- ====================================================== -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&height=220&color=0:09090f,50:211044,100:4935a8&text=ARPITA%20SINGH&fontSize=54&fontColor=ffffff&fontAlignY=42&desc=FULL-STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER&descSize=15&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&height=220\&color=0:09090f,50:211044,100:4935a8\&text=ARPITA%20SINGH\&fontSize=54\&fontColor=ffffff\&fontAlignY=42\&desc=FULL-STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER\&descSize=15\&descAlignY=65\&animation=fadeIn)" width="100%" />
+<img src="[https://capsule-render.vercel.app/api?type=rect&height=220&color=0:09090f,50:211044,100:4935a8&text=ARPITA%20SINGH&fontSize=54&fontColor=ffffff&fontAlignY=42&desc=FULL-STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER&descSize=15&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&height=220\&color=0:09090f,50:211044,100:4935a8\&text=ARPITA%20SINGH\&fontSize=54\&fontColor=ffffff\&fontAlignY=42\&desc=FULL-STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER\&descSize=15\&descAlignY=65\&animation=fadeIn)" width="100%" />
 
-\<br/>
+<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+meaningful+digital+experiences;Exploring+modern+web+technologies;Turning+ideas+into+working+software;Learning%2C+building%2C+and+improving](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=19\&duration=3000\&pause=900\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Building+meaningful+digital+experiences;Exploring+modern+web+technologies;Turning+ideas+into+working+software;Learning%2C+building%2C+and+improving)" alt="Typing SVG" />
+<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+meaningful+digital+experiences;Exploring+modern+web+technologies;Turning+ideas+into+working+software;Learning%2C+building%2C+and+improving](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=19\&duration=3000\&pause=900\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Building+meaningful+digital+experiences;Exploring+modern+web+technologies;Turning+ideas+into+working+software;Learning%2C+building%2C+and+improving)" alt="Typing SVG" />
 
-\<br/>\<br/>
+<br/>\<br/>
 
-\<a href="[https://codesarpita.github.io/](https://codesarpita.github.io/)">
-\<img src="[https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
-\</a>
-\<a href="[https://github.com/codesarpita](https://github.com/codesarpita)">
-\<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<a href="mailto\:arpitasingh9343\@gmail.com">
-\<img src="[https://img.shields.io/badge/EMAIL-4338CA?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-4338CA?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
+<a href="[https://codesarpita.github.io/](https://codesarpita.github.io/)">
+<img src="[https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
+</a>
+<a href="[https://github.com/codesarpita](https://github.com/codesarpita)">
+<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+</a>
+<a href="mailto\:arpitasingh9343\@gmail.com">
+<img src="[https://img.shields.io/badge/EMAIL-4338CA?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-4338CA?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+</a>
 
-\</div>
+</div>
 
 ---
 
-## 01 / About Me
+## 01  About Me
 
-\<img align="right" width="300" src="[https://github-readme-stats.vercel.app/api?username=codesarpita&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=codesarpita\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=8B5CF6\&text_color=C9D1D9\&rank_icon=github)" />
+<img align="right" width="300" src="[https://github-readme-stats.vercel.app/api?username=codesarpita&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=codesarpita\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=8B5CF6\&text_color=C9D1D9\&rank_icon=github)" />
 
 Hello! I'm **Arpita Singh**, a Computer Science and Engineering undergraduate and aspiring Full-Stack Developer.
 
@@ -44,51 +44,51 @@ I enjoy building responsive web experiences, exploring modern technologies, and 
 - Building projects that combine functionality with thoughtful design.
 - Continuously learning, experimenting, and improving my development skills.
 
-\<br clear="right"/>
+<br clear="right"/>
 
 ---
 
-## 02 / Technology Stack
+## 02  Technology Stack
 
-\<div align="center">
+<div align="center">
 
 ### Programming Languages & Web Technologies
 
-\<img src="[https://skillicons.dev/icons?i=c,html,css,js,ts&theme=dark](https://skillicons.dev/icons?i=c,html,css,js,ts\&theme=dark)" />
+<img src="[https://skillicons.dev/icons?i=c,html,css,js,ts&theme=dark](https://skillicons.dev/icons?i=c,html,css,js,ts\&theme=dark)" />
 
 ### Frameworks & Libraries
 
-\<img src="[https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark](https://skillicons.dev/icons?i=react,vite,tailwind\&theme=dark)" />
+<img src="[https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark](https://skillicons.dev/icons?i=react,vite,tailwind\&theme=dark)" />
 
 ### Tools & Development Environment
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,npm&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,npm\&theme=dark)" />
+<img src="[https://skillicons.dev/icons?i=git,github,vscode,npm&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,npm\&theme=dark)" />
 
-\</div>
+</div>
 
-\<br/>
+<br/>
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/Frontend_Development-8B5CF6?style=flat-square](https://img.shields.io/badge/Frontend_Development-8B5CF6?style=flat-square)"/> \<img src="[https://img.shields.io/badge/Responsive_Design-6366F1?style=flat-square](https://img.shields.io/badge/Responsive_Design-6366F1?style=flat-square)"/> \<img src="[https://img.shields.io/badge/Data_Visualization-7C3AED?style=flat-square](https://img.shields.io/badge/Data_Visualization-7C3AED?style=flat-square)"/> \<img src="[https://img.shields.io/badge/Problem_Solving-4F46E5?style=flat-square](https://img.shields.io/badge/Problem_Solving-4F46E5?style=flat-square)"/>
+<img src="[https://img.shields.io/badge/Frontend_Development-8B5CF6?style=flat-square](https://img.shields.io/badge/Frontend_Development-8B5CF6?style=flat-square)"/> \<img src="[https://img.shields.io/badge/Responsive_Design-6366F1?style=flat-square](https://img.shields.io/badge/Responsive_Design-6366F1?style=flat-square)"/> \<img src="[https://img.shields.io/badge/Data_Visualization-7C3AED?style=flat-square](https://img.shields.io/badge/Data_Visualization-7C3AED?style=flat-square)"/> \<img src="[https://img.shields.io/badge/Problem_Solving-4F46E5?style=flat-square](https://img.shields.io/badge/Problem_Solving-4F46E5?style=flat-square)"/>
 
-\</div>
+</div>
 
 ---
 
-## 03 / Featured Projects
+## 03  Featured Projects
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/codesarpita/india-atlas](https://github.com/codesarpita/india-atlas)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=codesarpita&repo=india-atlas&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=codesarpita\&repo=india-atlas\&theme=tokyonight\&hide_border=true)" />
-\</a>
+<a href="[https://github.com/codesarpita/india-atlas](https://github.com/codesarpita/india-atlas)">
+<img src="[https://github-readme-stats.vercel.app/api/pin/?username=codesarpita&repo=india-atlas&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=codesarpita\&repo=india-atlas\&theme=tokyonight\&hide_border=true)" />
+</a>
 
-\<a href="[https://github.com/codesarpita/codesarpita.github.io](https://github.com/codesarpita/codesarpita.github.io)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=codesarpita&repo=codesarpita.github.io&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=codesarpita\&repo=codesarpita.github.io\&theme=tokyonight\&hide_border=true)" />
-\</a>
+<a href="[https://github.com/codesarpita/codesarpita.github.io](https://github.com/codesarpita/codesarpita.github.io)">
+<img src="[https://github-readme-stats.vercel.app/api/pin/?username=codesarpita&repo=codesarpita.github.io&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=codesarpita\&repo=codesarpita.github.io\&theme=tokyonight\&hide_border=true)" />
+</a>
 
-\</div>
+</div>
 
 ### India Data Atlas
 
@@ -117,33 +117,33 @@ A personal website showcasing my background, education, technical skills and cer
 
 ---
 
-## 04 / GitHub Analytics
+## 04  GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=codesarpita&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=codesarpita\&show_icons=true\&include_all_commits=true\&count_private=true\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=8B5CF6\&text_color=C9D1D9)" />
+<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=codesarpita&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=codesarpita\&show_icons=true\&include_all_commits=true\&count_private=true\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=8B5CF6\&text_color=C9D1D9)" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=codesarpita&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=codesarpita\&layout=compact\&langs_count=8\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&text_color=C9D1D9)" />
+<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=codesarpita&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=codesarpita\&layout=compact\&langs_count=8\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&text_color=C9D1D9)" />
 
-\<br/>\<br/>
+<br/>\<br/>
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=codesarpita&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA](https://streak-stats.demolab.com?user=codesarpita\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=A78BFA\&fire=8B5CF6\&currStreakLabel=A78BFA)" />
+<img width="75%" src="[https://streak-stats.demolab.com?user=codesarpita&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA](https://streak-stats.demolab.com?user=codesarpita\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=A78BFA\&fire=8B5CF6\&currStreakLabel=A78BFA)" />
 
-\</div>
-
----
-
-## 05 / Contribution Activity
-
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=codesarpita&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C4B5FD&area=true&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=codesarpita\&bg_color=0D1117\&color=A78BFA\&line=8B5CF6\&point=C4B5FD\&area=true\&hide_border=true\&custom_title=Contribution%20Activity)" width="100%"/>
-
-\</div>
+</div>
 
 ---
 
-## 06 / Education & Certifications
+## 05  Contribution Activity
+
+<div align="center">
+
+<img src="[https://github-readme-activity-graph.vercel.app/graph?username=codesarpita&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C4B5FD&area=true&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=codesarpita\&bg_color=0D1117\&color=A78BFA\&line=8B5CF6\&point=C4B5FD\&area=true\&hide_border=true\&custom_title=Contribution%20Activity)" width="100%"/>
+
+</div>
+
+---
+
+## 06  Education & Certifications
 
 ### Education
 
@@ -163,27 +163,27 @@ Teerthanker Mahaveer University
 
 ---
 
-## 07 / Let's Connect
+## 07  Let's Connect
 
-\<div align="center">
+<div align="center">
 
 I'm always interested in connecting with developers, learning from new experiences, and exploring opportunities to collaborate on meaningful projects.
 
-\<br/>
+<br/>
 
-\<a href="[https://codesarpita.github.io/](https://codesarpita.github.io/)">
-\<img src="[https://img.shields.io/badge/WEBSITE-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/WEBSITE-7C3AED?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
-\</a>
-\<a href="[https://github.com/codesarpita](https://github.com/codesarpita)">
-\<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<a href="mailto\:arpitasingh9343\@gmail.com">
-\<img src="[https://img.shields.io/badge/EMAIL-4338CA?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-4338CA?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
+<a href="[https://codesarpita.github.io/](https://codesarpita.github.io/)">
+<img src="[https://img.shields.io/badge/WEBSITE-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/WEBSITE-7C3AED?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
+</a>
+<a href="[https://github.com/codesarpita](https://github.com/codesarpita)">
+<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+</a>
+<a href="mailto\:arpitasingh9343\@gmail.com">
+<img src="[https://img.shields.io/badge/EMAIL-4338CA?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-4338CA?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+</a>
 
-\<br/>\<br/>
+<br/>\<br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:4935a8,100:09090f&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:4935a8,100:09090f\&height=120\&section=footer)" width="100%"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:4935a8,100:09090f&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:4935a8,100:09090f\&height=120\&section=footer)" width="100%"/>
 
 **Building with purpose. Learning without limits.**
 
