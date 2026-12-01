@@ -8,14 +8,13 @@
 
 <div align="center">
 
-<img src="[https://capsule-render.vercel.app/api?type=rect&height=220&color=0:09090f,50:211044,100:4935a8&text=ARPITA%20SINGH&fontSize=54&fontColor=ffffff&fontAlignY=42&desc=FULL-STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER&descSize=15&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&height=220\&color=0:09090f,50:211044,100:4935a8\&text=ARPITA%20SINGH\&fontSize=54\&fontColor=ffffff\&fontAlignY=42\&desc=FULL-STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER\&descSize=15\&descAlignY=65\&animation=fadeIn)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:09090f,50:211044,100:4935a8&text=ARPITA%20SINGH&fontSize=54&fontColor=ffffff&fontAlignY=42&desc=FULL-STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER&descSize=15&descAlignY=65&animation=fadeIn" width="100%" alt="Arpita Singh Profile Banner"/>
 
 <br/>
 
-<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+meaningful+digital+experiences;Exploring+modern+web+technologies;Turning+ideas+into+working+software;Learning%2C+building%2C+and+improving](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=19\&duration=3000\&pause=900\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Building+meaningful+digital+experiences;Exploring+modern+web+technologies;Turning+ideas+into+working+software;Learning%2C+building%2C+and+improving)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+meaningful+digital+experiences;Exploring+modern+web+technologies;Turning+ideas+into+working+software;Learning%2C+building%2C+and+improving" alt="Typing SVG"/>
 
-<br/>\<br/>
-
+<br/><br/>
 <a href="[https://codesarpita.github.io/](https://codesarpita.github.io/)">
 <img src="[https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
 </a>
